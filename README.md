@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # flutter_lab06
 
 A new Flutter project.
@@ -15,3 +16,7 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# Practica06_TecnologiasMoviles-06-Ejercicio01
+Se presenta el ejercicio de la guia de semana 6
+>>>>>>> 3b6b56dafb3788c4514bb1efcfbc15dfb08e88db
