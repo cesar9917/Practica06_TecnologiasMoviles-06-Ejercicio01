@@ -1,22 +1,23 @@
-<<<<<<< HEAD
-# flutter_lab06
+# 📱 Calculadora de Edad - Flutter
 
-A new Flutter project.
+Ejercicio 1 del Laboratorio 06 de Tecnologías Móviles. Una app sencilla para calcular la edad usando **Material 3**.
 
-## Getting Started
+## 📸 Screenshots
 
-This project is a starting point for a Flutter application.
+| Pantalla Inicial | Error de Validación | Resultado |
+| :---: | :---: | :---: |
+| ![1](./images/inicio.png) | ![2](./images/error.png) | ![3](./images/resultado.png) |
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠️ Tecnologías
+* **Framework:** Flutter
+* **Lenguaje:** Dart
+* **UI:** Material Design 3
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## ⚙️ Características
+* Validación de rango (1900 - 2026).
+* Uso de `StatefulWidget` para cambios en tiempo real.
+* Diseño basado en `Card` y `FilledButton`.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-=======
-# Practica06_TecnologiasMoviles-06-Ejercicio01
-Se presenta el ejercicio de la guia de semana 6
->>>>>>> 3b6b56dafb3788c4514bb1efcfbc15dfb08e88db
+## 🚀 Ejecución rápida
+```bash
+flutter run
